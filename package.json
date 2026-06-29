@@ -1,0 +1,45 @@
+{
+  "name": "sdk-auth-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for SDK authentication documentation quality.",
+  "type": "module",
+  "bin": {
+    "sdk-auth-doctor": "bin/sdk-auth-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/sdk-auth-doctor.js examples/good.md --min-score 85 && node bin/sdk-auth-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "sdk",
+    "auth",
+    "oauth",
+    "api-key",
+    "developer-experience",
+    "documentation",
+    "cli"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/sdk-auth-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/sdk-auth-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/sdk-auth-doctor#readme"
+}
